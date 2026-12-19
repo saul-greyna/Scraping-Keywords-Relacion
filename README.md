@@ -201,6 +201,15 @@ TOP_RELACIONADOS      = 8      # Máximo de productos relacionados por categorí
 
 ---
 
+## Desarrollo con Docker
+
+```bash
+# Coloca los CSV/XLSX de entrada en la raíz del repositorio y ejecuta:
+docker compose run --rm app
+```
+
+El contenedor instala las dependencias de Python la primera vez y deja el reporte generado en el bind mount del repositorio.
+
 ## Contribución
 
 Las contribuciones son bienvenidas. Para cambios grandes, por favor abre un issue primero.
